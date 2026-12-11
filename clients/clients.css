@@ -1,0 +1,358 @@
+/* Client-facing SEO page — Arabic, lead generation.
+   Sits on top of styles.css and ar.css: same tokens, same type, calmer blocks. */
+
+.c-hero {
+  padding: 3rem 0 3.25rem;
+  border-bottom: 1px solid var(--line);
+}
+
+@media (min-width: 48em) {
+  .c-hero { padding: 4.5rem 0 4.75rem; }
+}
+
+.c-hero-in { max-width: 46rem; }
+
+.c-hero .c-hero-in { margin-inline-end: auto; }
+
+.c-hero h1 {
+  font-size: clamp(2rem, 5.6vw, 3rem);
+  line-height: 1.22;
+  letter-spacing: -0.01em;
+  margin: 0 0 1.1rem;
+  max-width: 28rem;
+}
+
+.c-lead {
+  margin: 0 0 1.6rem;
+  font-size: 1.08rem;
+  color: var(--ink-2);
+  max-width: 40rem;
+}
+
+.c-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 0 0 1.1rem;
+}
+
+.c-note {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+/* ---------- Sections ---------- */
+
+.c-section { padding: 3rem 0; }
+.c-section + .c-section { border-top: 1px solid var(--line); }
+
+@media (min-width: 48em) {
+  .c-section { padding: 4rem 0; }
+}
+
+.c-band {
+  background: var(--wash);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.c-head {
+  max-width: 40rem;
+  margin: 0 0 2rem;
+}
+
+.c-head h2 {
+  margin: 0 0 0.55rem;
+  font-size: clamp(1.5rem, 3.6vw, 2rem);
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+}
+
+.c-head p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.98rem;
+}
+
+/* ---------- Services ---------- */
+
+.cards {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1px;
+  background: var(--line);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+@media (min-width: 44em) {
+  .cards { grid-template-columns: 1fr 1fr; }
+}
+
+.cards li {
+  background: var(--card);
+  padding: 1.4rem 1.35rem 1.5rem;
+}
+
+.cards h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.06rem;
+  letter-spacing: -0.01em;
+}
+
+.cards p {
+  margin: 0;
+  font-size: 0.97rem;
+  color: var(--ink-2);
+}
+
+/* ---------- Process ---------- */
+
+.steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1.1rem;
+  max-width: 46rem;
+}
+
+@media (min-width: 48em) {
+  .steps { grid-template-columns: 1fr 1fr; gap: 1.4rem 2rem; }
+}
+
+.steps li {
+  display: flex;
+  gap: 0.9rem;
+  align-items: flex-start;
+}
+
+.step-num {
+  flex: 0 0 auto;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 999px;
+  border: 1px solid var(--line-2);
+  background: var(--card);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--accent-ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.steps h3 {
+  margin: 0.15rem 0 0.35rem;
+  font-size: 1.02rem;
+}
+
+.steps p {
+  margin: 0;
+  font-size: 0.96rem;
+  color: var(--ink-2);
+}
+
+/* ---------- Work ---------- */
+
+.workgrid {
+  display: grid;
+  gap: 1.1rem;
+}
+
+@media (min-width: 48em) {
+  .workgrid { grid-template-columns: 1fr 1fr; gap: 1.4rem; }
+}
+
+.workcard {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1.5rem 1.4rem 1.4rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.workcard .kicker { margin-bottom: 0.5rem; }
+
+.workcard h3 {
+  margin: 0 0 0.6rem;
+  font-size: 1.2rem;
+  letter-spacing: -0.01em;
+}
+
+.workcard > p {
+  margin: 0 0 1.1rem;
+  font-size: 0.96rem;
+  color: var(--ink-2);
+}
+
+.worknums {
+  list-style: none;
+  margin: 0 0 1.2rem;
+  padding: 0.9rem 0 0;
+  border-top: 1px solid var(--line);
+  display: grid;
+  gap: 0.7rem;
+}
+
+.worknums li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.wn {
+  font-size: 1.45rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+
+.wl {
+  font-size: 0.86rem;
+  color: var(--muted);
+}
+
+.more {
+  margin-top: auto;
+  font-size: 0.9rem;
+  font-weight: 600;
+  align-self: flex-start;
+}
+
+/* ---------- Proof ---------- */
+
+.proof-figure {
+  margin: 0 0 1.75rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 0.75rem;
+}
+
+.proof-figure .exhibit { display: block; }
+
+.proof-figure img {
+  border-radius: 6px;
+  border: 1px solid var(--line);
+}
+
+.proof-figure figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+  align-items: baseline;
+  justify-content: space-between;
+  padding: 0.8rem 0.25rem 0.15rem;
+  font-size: 0.86rem;
+  color: var(--muted);
+}
+
+.exhibit-link { font-weight: 600; white-space: nowrap; }
+
+.slots {
+  display: grid;
+  gap: 1rem;
+}
+
+@media (min-width: 44em) {
+  .slots { grid-template-columns: 1fr 1fr; }
+}
+
+.slot {
+  border: 1px dashed var(--line-2);
+  border-radius: var(--radius);
+  padding: 1.2rem 1.2rem 1.1rem;
+  background: transparent;
+}
+
+.slot-tag {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.55rem;
+}
+
+.slot h3 {
+  margin: 0 0 0.4rem;
+  font-size: 1rem;
+}
+
+.slot p {
+  margin: 0 0 0.7rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.slot-state {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--muted);
+  border: 1px solid var(--line-2);
+  border-radius: 999px;
+  padding: 0.18rem 0.6rem;
+}
+
+/* ---------- Call to action ---------- */
+
+.c-cta {
+  border-top: 1px solid var(--line);
+  background: var(--ink);
+  color: #f4f2ee;
+  padding: 2.6rem 0;
+}
+
+.c-cta-in {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.6rem 3rem;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.c-cta h2 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(1.4rem, 3.4vw, 1.8rem);
+  color: #fff;
+}
+
+.c-cta p {
+  margin: 0;
+  max-width: 32rem;
+  color: #cfcbc3;
+  font-size: 0.97rem;
+}
+
+.c-cta-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.6rem;
+  font-size: 0.95rem;
+}
+
+.c-cta-list a { color: #f4f2ee; }
+
+.c-cta-list .btn-solid {
+  background: #fff;
+  color: var(--ink);
+}
+
+.c-cta-list .btn-solid:hover { background: #eeece7; }
+
+/* ---------- Top bar on this page: name at the start, CTA at the end ---------- */
+
+.topbar-in { justify-content: space-between; }
+.topbar-in .who { margin-inline-start: 0; }
